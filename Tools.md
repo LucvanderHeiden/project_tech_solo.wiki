@@ -13,3 +13,6 @@ Template engines zijn een handige tool die helpen met het bouwen van (vooral) se
 
 ### EJS
 EJS is een voorbeeld van een template engine en is daarnaast de template engine die ik gebruikt heb voor deze applicatie. Voor EJS hoef je geen gekke nieuwe syntax of taal te leren maar kun je gewoon gebruik maken van JavaScript. Daarnaast heeft EJS enorm veel gebruikers waardoor er sneller hulp te vinden is wanneer je tegen een probleem aanloopt. Om deze redenen heb ik gekozen EJS te gebruiken.
+
+## Dotenv
+Dotenv maakt gebruikt van environment variables. Hiermee kunnen we de inhoud van bepaalde variabelen eigenlijk verstoppen in onze code, zodat deze niet openbaar beschikbaar is. Dit is in dit project handig aangezien de code openbaar op GitHub staat. In je code zal je soms database wachtwoorden of andere geheime keys moeten noemen waarvan je niet wilt dat anderen deze kunnen zien. Environment variables komen hier van pas aangezien je hiermee dus deze wachtwoorden en keys kan verstoppen.
